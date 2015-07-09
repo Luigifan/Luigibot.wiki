@@ -26,3 +26,10 @@
   - Usage: `!commands`
 
   - Writes a link to this page.
+
+- !lastfm
+  - Usage: `!lastfm <lastfm username>`
+
+  - Example: `!lastfm mrmiketheripper`
+
+  - `mrmiketheripper last listened to Numb Sickened Eyes by Killswitch Engage`
