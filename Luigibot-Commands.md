@@ -1,4 +1,4 @@
-# Commands List
+# User Commands List
 
 - !seen
 
@@ -33,3 +33,54 @@
   - Example: `!lastfm mrmiketheripper`
 
   - `mrmiketheripper last listened to Numb Sickened Eyes by Killswitch Engage`
+
+- !42
+  - Usage: `!42`
+  - Try it to find out!
+
+
+
+# Operator Commands List
+
+- !selfdestruct
+  - Usage: `!selfdestruct`
+  - Causes the bot to do a safe exit (saving databases/settings, etc)
+
+- !enable8ball, !enableeightball
+  - Usage: `!enable8ball`
+  - Enables the eight ball command.
+
+- !disable8ball, !disableeightball
+  - Usage: `!disable8ball`
+  - Disables the eight ball command.
+
+- !enableslap
+  - Usage: `!enableslap`
+  - Enables the slap command.
+
+- !disableslap
+  - Usage: `!disableslap`
+  - Disables the slap command. 
+
+# Command Line Commands List
+
+In addition to these, when running Luigibot from the command line, you have access to a set of commands that you can enter into the command line. These are prefixed with a / as opposed to an !.
+
+- /help
+  - Shows a list of commands
+
+- /me
+  - Usage: `/me <text>`
+  - Sends an action to the currently connected channel
+
+- /enableslap
+  - Enables the slap command.
+
+- /disableslap
+  - Disables the slap command.
+
+- /enable8ball OR /enableeightball
+  - Enables the eight ball command. 
+
+- /disable8ball OR /disableeightball
+  - Disables the eight ball command. 
