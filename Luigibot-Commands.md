@@ -38,7 +38,10 @@
   - Usage: `!42`
   - Try it to find out!
 
-
+- !status
+  - Usage: `!status`
+  - Prints the status of various Luigibot commands.
+  - `Slap Enabled: True. Eight Ball Enabled: True.`
 
 # Operator Commands List
 
