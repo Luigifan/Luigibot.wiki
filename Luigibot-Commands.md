@@ -65,6 +65,12 @@
   - Usage: `!disableslap`
   - Disables the slap command. 
 
+- !disablewelcome
+  - Disables the welcome command on entry.
+
+- !enablewelcome
+  - Enables the welcome command on entry.
+
 # Command Line Commands List
 
 In addition to these, when running Luigibot from the command line, you have access to a set of commands that you can enter into the command line. These are prefixed with a / as opposed to an !.
@@ -87,3 +93,9 @@ In addition to these, when running Luigibot from the command line, you have acce
 
 - /disable8ball OR /disableeightball
   - Disables the eight ball command. 
+
+- /disablewelcome
+  - Disables the welcome command on entry.
+
+- /enablewelcome
+  - Enables the welcome command on entry.
