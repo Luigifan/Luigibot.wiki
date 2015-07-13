@@ -1,74 +1,74 @@
 # User Commands List
 
-- !seen
+- ?seen
 
-  - Usage: `!seen <username>`
+  - Usage: `?seen <username>`
 
-  - Example: `!seen Luigifan2010`
+  - Example: `?seen Luigifan2010`
 
   - `Luigifan2010 was last seen at 7/9/2015 3:34:23 PM (EST)`
 
 - !slap
-  - Usage: `!slap <username>`
+  - Usage: `?slap <username>`
 
-  - Example: `!slap Luigifan2010`
+  - Example: `?slap Luigifan2010`
 
   - `*Luigibot slaps Luigifan2010 around with a giant fish."`
 
-- !8ball, !eightball, !fortune
-  - Usage: `!8ball <fortune>`
+- ?8ball, ?eightball, ?fortune
+  - Usage: `?8ball <fortune>`
 
-  - Example: `!8ball Will I ever get laid?`
+  - Example: `?8ball Will I ever get laid?`
 
   - `Reply hazy, try again.`
 
-- !commands, !help
-  - Usage: `!commands`
+- ?commands, ?help
+  - Usage: `?commands`
 
   - Writes a link to this page.
 
-- !lastfm
-  - Usage: `!lastfm <lastfm username>`
+- ?lastfm
+  - Usage: `?lastfm <lastfm username>`
 
-  - Example: `!lastfm mrmiketheripper`
+  - Example: `?lastfm mrmiketheripper`
 
   - `mrmiketheripper last listened to Numb Sickened Eyes by Killswitch Engage`
 
-- !42
-  - Usage: `!42`
+- ?42
+  - Usage: `?42`
   - Try it to find out!
 
-- !status
-  - Usage: `!status`
+- ?status
+  - Usage: `?status`
   - Prints the status of various Luigibot commands.
   - `Slap Enabled: False. Eight Ball Enabled: True`
 
 # Operator Commands List
 
-- !selfdestruct
-  - Usage: `!selfdestruct`
+- ?selfdestruct
+  - Usage: `?selfdestruct`
   - Causes the bot to do a safe exit (saving databases/settings, etc)
 
-- !enable8ball, !enableeightball
-  - Usage: `!enable8ball`
+- ?enable8ball, ?enableeightball
+  - Usage: `?enable8ball`
   - Enables the eight ball command.
 
-- !disable8ball, !disableeightball
-  - Usage: `!disable8ball`
+- ?disable8ball, ?disableeightball
+  - Usage: `?disable8ball`
   - Disables the eight ball command.
 
 - !enableslap
   - Usage: `!enableslap`
   - Enables the slap command.
 
-- !disableslap
-  - Usage: `!disableslap`
+- ?disableslap
+  - Usage: `?disableslap`
   - Disables the slap command. 
 
-- !disablewelcome
+- ?disablewelcome
   - Disables the welcome command on entry.
 
-- !enablewelcome
+- ?enablewelcome
   - Enables the welcome command on entry.
 
 # Command Line Commands List
