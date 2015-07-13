@@ -8,7 +8,7 @@
 
   - `Luigifan2010 was last seen at 7/9/2015 3:34:23 PM (EST)`
 
-- !slap
+- ?slap
   - Usage: `?slap <username>`
 
   - Example: `?slap Luigifan2010`
