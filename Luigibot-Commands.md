@@ -1,5 +1,7 @@
 # User Commands List
 
+Command prefixes are now user customisable. These commands are shown assuming your command prefix is set to `?`.
+
 - ?seen
 
   - Usage: `?seen <username>`
@@ -34,6 +36,10 @@
 
   - `mrmiketheripper last listened to Numb Sickened Eyes by Killswitch Engage`
 
+- ?version
+  - Usage: `?version`
+  - Writes the current version of Luigibot to the chat along with a link back to this GitHub repository.
+
 - ?42
   - Usage: `?42`
   - Try it to find out!
@@ -51,6 +57,16 @@
   - Examples: `?ann /me welcomes {0}` will produce `* Luigibot welcomes Luigifan2010` on `?ann test`
   - `{0}` is the user token. 
   - `/me` is an optional token to indicate that you want the message to be performed as an ACTION.
+
+- ?changeprefix
+  - Usage: `?changeprefix <char>`
+  - Examples: `?changeprefix !`
+  - Any single character can be used, though odd characters like `?` and `-` are recommended.
+
+- ?kick
+  - Usage: `?kick <user> <reason>` or `?kick <user>`
+  - Examples: `?kick AeroMatter get rekt son`
+  - Kicks a user from the channel with a specified reason.
 
 - ?getmodes
   - Usage: `?getmodes`
