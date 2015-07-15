@@ -99,3 +99,17 @@ In addition to these, when running Luigibot from the command line, you have acce
 
 - /enablewelcome
   - Enables the welcome command on entry.
+
+- /msg
+  - Usage: `/msg <user> <msg>`
+  - sends a `PRIVMSG` to a user
+
+- /identify
+  - Should auto authentication fail, you can manually authenticate using this command.
+
+- /setnickservpass
+  - Sets the password for use by NickServ.
+
+- /register
+  - Usage: `/register <email> <password`
+  - Attempts NickServ authetication via a `PRIVMSG`.
