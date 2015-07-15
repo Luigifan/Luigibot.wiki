@@ -45,6 +45,17 @@
 
 # Operator Commands List
 
+- ?ann
+  - Usage: `?ann <welcome message>` OR `?ann test`
+  - Sets the welcome message to be shown on a user join. Or, with the argument test, tests the welcome message using your username.
+  - Examples: `?ann /me welcomes {0}` will produce `* Luigibot welcomes Luigifan2010` on `?ann test`
+  - `{0}` is the user token. 
+  - `/me` is an optional token to indicate that you want the message to be performed as an ACTION.
+
+- ?getmodes
+  - Usage: `?getmodes`
+  - Sends the current bot's user modes as a PRIVMSG to the channel.
+
 - ?selfdestruct
   - Usage: `?selfdestruct`
   - Causes the bot to do a safe exit (saving databases/settings, etc)
@@ -57,8 +68,8 @@
   - Usage: `?disable8ball`
   - Disables the eight ball command.
 
-- !enableslap
-  - Usage: `!enableslap`
+- ?enableslap
+  - Usage: `?enableslap`
   - Enables the slap command.
 
 - ?disableslap
