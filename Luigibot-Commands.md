@@ -106,6 +106,14 @@ Command prefixes are now user customisable. These commands are shown assuming yo
 - ?enablewelcome
   - Enables the welcome command on entry.
 
+- ?adduser
+  - Usage: `?adduser <nick>`
+  - Adds a user to the "VIP List". This list of users is allowed to run admin commands, such as ?enablewelcome
+
+- ?removeuser
+  - Usage: `?removeuser <nick>`
+  - Removes a user from the "VIP List".
+
 # Command Line Commands List
 
 In addition to these, when running Luigibot from the command line, you have access to a set of commands that you can enter into the command line. These are prefixed with a / as opposed to an !.
@@ -164,3 +172,11 @@ In addition to these, when running Luigibot from the command line, you have acce
 - /nick
   - Usage: `/nick <nick>`
   - Attempts to change the nick to the requested.
+
+- /adduser
+  - Usage: `/adduser <nick>`
+  - Adds a user to the "VIP List".
+
+- /removeuser
+  - Usage: `/removeuser <nick>`
+  - Removes a user from the "VIP List".
