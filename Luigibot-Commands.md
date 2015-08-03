@@ -180,3 +180,6 @@ In addition to these, when running Luigibot from the command line, you have acce
 - /removeuser
   - Usage: `/removeuser <nick>`
   - Removes a user from the "VIP List".
+
+- /save
+  - Forces a save of the json seen database and settings.
