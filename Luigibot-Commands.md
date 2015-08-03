@@ -76,6 +76,14 @@ Command prefixes are now user customisable. These commands are shown assuming yo
   - Usage: `?selfdestruct`
   - Causes the bot to do a safe exit (saving databases/settings, etc)
 
+- ?enableseen
+  - Usage: `?enableseen`
+  - Enables the seen command.
+
+- ?disableseen
+  - Usage: `?disableseen`
+  - Disables the seen command.
+
 - ?enable8ball, ?enableeightball
   - Usage: `?enable8ball`
   - Enables the eight ball command.
@@ -140,3 +148,19 @@ In addition to these, when running Luigibot from the command line, you have acce
 - /register
   - Usage: `/register <email> <password`
   - Attempts NickServ authetication via a `PRIVMSG`.
+
+- /disableseen
+  - Usage: `/disableseen`
+  - Disables the seen command.
+
+- /enableseen
+  - Usage: `/enableseen`
+  - Enables the seen command
+
+- /changeprefix
+  - Usage: `/changeprefix <char>`
+  - Changes the command prefix to a single specified char.
+
+- /nick
+  - Usage: `/nick <nick>`
+  - Attempts to change the nick to the requested.
